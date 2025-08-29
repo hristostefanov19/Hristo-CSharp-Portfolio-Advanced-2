@@ -1,0 +1,1 @@
+A console-based multiple-choice quiz game in C#. Allows users to answer questions, tracks the score, and demonstrates object-oriented programming, loops, and conditional logic.

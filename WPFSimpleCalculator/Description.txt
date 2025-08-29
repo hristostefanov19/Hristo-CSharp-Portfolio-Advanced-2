@@ -1,0 +1,1 @@
+A simple calculator application built with WPF/Windows Forms. Supports basic arithmetic operations (+, -, *, /) and demonstrates GUI handling, button events, and core C# logic.

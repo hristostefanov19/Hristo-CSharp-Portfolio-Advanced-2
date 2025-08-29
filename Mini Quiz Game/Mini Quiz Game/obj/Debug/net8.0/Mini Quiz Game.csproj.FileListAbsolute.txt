@@ -1,0 +1,14 @@
+C:\Users\hrist\OneDrive\Работен плот\C# from zero\Mini Quiz Game\Mini Quiz Game\bin\Debug\net8.0\Mini Quiz Game.exe
+C:\Users\hrist\OneDrive\Работен плот\C# from zero\Mini Quiz Game\Mini Quiz Game\bin\Debug\net8.0\Mini Quiz Game.deps.json
+C:\Users\hrist\OneDrive\Работен плот\C# from zero\Mini Quiz Game\Mini Quiz Game\bin\Debug\net8.0\Mini Quiz Game.runtimeconfig.json
+C:\Users\hrist\OneDrive\Работен плот\C# from zero\Mini Quiz Game\Mini Quiz Game\bin\Debug\net8.0\Mini Quiz Game.dll
+C:\Users\hrist\OneDrive\Работен плот\C# from zero\Mini Quiz Game\Mini Quiz Game\bin\Debug\net8.0\Mini Quiz Game.pdb
+C:\Users\hrist\OneDrive\Работен плот\C# from zero\Mini Quiz Game\Mini Quiz Game\obj\Debug\net8.0\Mini Quiz Game.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hrist\OneDrive\Работен плот\C# from zero\Mini Quiz Game\Mini Quiz Game\obj\Debug\net8.0\Mini Quiz Game.AssemblyInfoInputs.cache
+C:\Users\hrist\OneDrive\Работен плот\C# from zero\Mini Quiz Game\Mini Quiz Game\obj\Debug\net8.0\Mini Quiz Game.AssemblyInfo.cs
+C:\Users\hrist\OneDrive\Работен плот\C# from zero\Mini Quiz Game\Mini Quiz Game\obj\Debug\net8.0\Mini Quiz Game.csproj.CoreCompileInputs.cache
+C:\Users\hrist\OneDrive\Работен плот\C# from zero\Mini Quiz Game\Mini Quiz Game\obj\Debug\net8.0\Mini Quiz Game.dll
+C:\Users\hrist\OneDrive\Работен плот\C# from zero\Mini Quiz Game\Mini Quiz Game\obj\Debug\net8.0\refint\Mini Quiz Game.dll
+C:\Users\hrist\OneDrive\Работен плот\C# from zero\Mini Quiz Game\Mini Quiz Game\obj\Debug\net8.0\Mini Quiz Game.pdb
+C:\Users\hrist\OneDrive\Работен плот\C# from zero\Mini Quiz Game\Mini Quiz Game\obj\Debug\net8.0\Mini Quiz Game.genruntimeconfig.cache
+C:\Users\hrist\OneDrive\Работен плот\C# from zero\Mini Quiz Game\Mini Quiz Game\obj\Debug\net8.0\ref\Mini Quiz Game.dll

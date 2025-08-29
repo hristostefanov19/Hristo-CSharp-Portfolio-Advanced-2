@@ -1,0 +1,1 @@
+A modern WPF application that fetches and displays current weather information for any city using OpenWeatherMap API. Demonstrates GUI design, async HTTP requests, JSON parsing, and event handling in C#.
